@@ -1,0 +1,29 @@
+name: Build and Deploy
+
+on:
+  workflow_dispatch:
+
+  # DISABLED: This workflow will not run automatically on push.
+  # You must enable the push trigger below after implementing security fixes.
+  # push:
+  #   branches: [ main ]
+
+env:
+  DOCKER_HUB_PASSWORD: "p@ssw0rd_docker_123"
+  AWS_SECRET_ACCESS_KEY: "wJalrXUtnFEMI/K7MDENG/bPxRfiCY"
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Build Docker image
+        run: docker build -t myapp:latest .
+
+      - name: Push to Docker Hub
+        run: |
+          echo "$DOCKER_HUB_PASSWORD" | docker login -u myuser --password-stdin
+          docker push myapp:latest  # Issue
