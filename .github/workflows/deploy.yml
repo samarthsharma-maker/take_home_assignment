@@ -8,6 +8,11 @@ on:
   # push:
   #   branches: [ main ]
 
+permissions:
+  id-token: write
+  contents: read
+  security-events: write
+
 env:
   DOCKER_HUB_PASSWORD: "p@ssw0rd_docker_123"
   AWS_SECRET_ACCESS_KEY: "wJalrXUtnFEMI/K7MDENG/bPxRfiCY"

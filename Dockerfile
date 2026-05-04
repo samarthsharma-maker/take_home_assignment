@@ -4,7 +4,7 @@ WORKDIR /app
 
 COPY . .
 
-RUN npm install
+RUN npm install --omit=dev
 
 ENV SECRET_KEY=s3cr3t_k3y_abc123
 
