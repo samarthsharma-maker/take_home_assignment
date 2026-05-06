@@ -12,7 +12,7 @@ You've just been assigned a DevSecOps challenge at Scaler. A Node.js web applica
 
 The app is a simple Node.js web server. Your job isn't to change the app code, just fix the infrastructure around it.
 
-**AI policy:** You are free and encouraged to use AI tools (ChatGPT, Claude, Copilot, etc.) anywhere in this assignment. We won't penalize you for using them. However, your explanations must be in your own words. The follow-up call will probe whether you understand what you built and why.
+**AI policy:** You are free and encouraged to use AI tools (ChatGPT, Claude, Copilot, etc.) anywhere in this assignment. We won't penalize you for using them. However, your explanations must be in your own words.
 
 ---
 
